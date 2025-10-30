@@ -8,8 +8,8 @@ const Article = () => {
       data-current="true"
       data-promotional="false"
       islast="false"
-      data-id="68c7ec4d0215019d6ccfd0e0"
-      data-slug="/features/insight/dulquer-salmaan-on-the-unexpected-success-of-lokah-we-thought-we-might-lose-money-on-this-film"
+      data-id="689c4e323bc3b8556fba1014"
+      data-slug="/lifestyle/travel/celebrity-cars-what-do-prabhas-hrithik-allu-arjun-hrithik-roshan-and-shraddha-kapoor-drive"
       style={{ position: "relative" }}
     >
       <section id="storiesherosec" className="Stories_storiesHeroSec__eOd_9">
@@ -19,27 +19,26 @@ const Article = () => {
               <div className="Stories_breadcumSec__5W47j">
                 <ol className="Stories_breadcrumb__GxI6O">
                   <li className="Stories_breadcrumb-item__0eUTU">
-                    <a href="/features">Features</a>
+                    <a href="/lifestyle">Lifestyle</a>
                   </li>
                   <li className="Stories_breadcrumb-item__0eUTU">
-                    <a href="/features/insight">Insight</a>
+                    <a href="/lifestyle/travel">Travel</a>
                   </li>
                 </ol>
               </div>
               <div className="Stories_contentSec__EbmC6">
                 <h1>
-                  Dulquer Salmaan On Pan-Indian Success of 'Lokah': 'We Thought
-                  We Might Lose Money on This Film'
+                  Celebrity Cars: From Prabhas and Hrithik Roshan to M.S. Dhoni
+                  and Natasha Poonawalla, Who Drives What?
                 </h1>
                 <p>
-                  Actor-producer Dulquer Salmaan says that the team braced for a
-                  loss before 'Lokah: Chapter 1 - Chandra' became a nationwide
-                  hit.{" "}
+                  Perfectly matched with their owners, these shiny wheels
+                  deliver opulence and are driven by ambition.
                 </p>
                 <div className="Stories_author_wrapper__X_Bc3">
                   <div>
                     <img
-                      alt="Team THR India"
+                      alt="Maahi Shah"
                       loading="lazy"
                       width={50}
                       height={50}
@@ -47,7 +46,7 @@ const Article = () => {
                       data-nimg={1}
                       className="Stories_author_image__mA2__"
                       style={{ color: "transparent" }}
-                      srcSet="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Fbms-new%2Fwriter%2F-2024-09-22T13%253A03%253A07.306Z-100x100%2520THR%2520favicon.png&w=128&q=75"
+                      src="https://www.hollywoodreporterindia.com/_next/image?url=%2Fplaceholder%2Fauthor_placeholder.jpg&w=128&q=75"
                     />
                   </div>
                   <div className="Stories_author_right__4NHrP">
@@ -61,9 +60,7 @@ const Article = () => {
                     >
                       <span className="Stories_author_name__6fo16">
                         By{/* */}{" "}
-                        <span style={{ cursor: "pointer" }}>
-                          Team THR India
-                        </span>
+                        <span style={{ cursor: "pointer" }}>Maahi Shah</span>
                       </span>
                       <span>
                         <svg
@@ -93,7 +90,7 @@ const Article = () => {
                       </span>
                     </div>
                     <span className="Stories_timeline__WwKrc">
-                      LAST UPDATED: {/* */}SEP 15, 2025, 17:17 IST
+                      LAST UPDATED: {/* */}OCT 27, 2025, 13:49 IST
                     </span>
                     <span
                       className="Stories_timeline__WwKrc"
@@ -115,7 +112,7 @@ const Article = () => {
               <ul className="Stories_followus__pCkrF">
                 <a
                   target="_blank"
-                  href="https://wa.me/?text=https://www.hollywoodreporterindia.com/features/insight/dulquer-salmaan-on-the-unexpected-success-of-lokah-we-thought-we-might-lose-money-on-this-film"
+                  href="https://wa.me/?text=https://www.hollywoodreporterindia.com/lifestyle/travel/celebrity-cars-what-do-prabhas-hrithik-allu-arjun-hrithik-roshan-and-shraddha-kapoor-drive"
                 >
                   <li className="Stories_items__gSCVK">
                     <span className="Stories_tooltipText__7XsEo">
@@ -137,7 +134,7 @@ const Article = () => {
                 </a>
                 <a
                   target="_blank"
-                  href="https://www.facebook.com/dialog/share?app_id=145634995501895&display=popup&href=https://www.hollywoodreporterindia.com/features/insight/dulquer-salmaan-on-the-unexpected-success-of-lokah-we-thought-we-might-lose-money-on-this-film&redirect_uri=https://www.hollywoodreporterindia.com/features/insight/dulquer-salmaan-on-the-unexpected-success-of-lokah-we-thought-we-might-lose-money-on-this-film"
+                  href="https://www.facebook.com/dialog/share?app_id=145634995501895&display=popup&href=https://www.hollywoodreporterindia.com/lifestyle/travel/celebrity-cars-what-do-prabhas-hrithik-allu-arjun-hrithik-roshan-and-shraddha-kapoor-drive&redirect_uri=https://www.hollywoodreporterindia.com/lifestyle/travel/celebrity-cars-what-do-prabhas-hrithik-allu-arjun-hrithik-roshan-and-shraddha-kapoor-drive"
                 >
                   <li className="Stories_items__gSCVK">
                     <span className="Stories_tooltipText__7XsEo">
@@ -159,7 +156,7 @@ const Article = () => {
                 </a>
                 <a
                   target="_blank"
-                  href="https://twitter.com/intent/tweet?text=https://www.hollywoodreporterindia.com/features/insight/dulquer-salmaan-on-the-unexpected-success-of-lokah-we-thought-we-might-lose-money-on-this-film"
+                  href="https://twitter.com/intent/tweet?text=https://www.hollywoodreporterindia.com/lifestyle/travel/celebrity-cars-what-do-prabhas-hrithik-allu-arjun-hrithik-roshan-and-shraddha-kapoor-drive"
                 >
                   <li className="Stories_items__gSCVK">
                     <span className="Stories_tooltipText__7XsEo">
@@ -201,16 +198,11 @@ const Article = () => {
             <div className="col-md-12">
               <div className="ad-flex-all">
                 <div
-                  id="div-gpt-ad-stories-top-68c7ec4d0215019d6ccfd0e0"
+                  id="div-gpt-ad-stories-top-689c4e323bc3b8556fba1014"
                   data-cy="Ad"
                   className="ad-text"
-                  data-google-query-id="CLO5mb-G3Y8DFUmoZgIdI6kE2w"
-                >
-                  <div
-                    id="google_ads_iframe_/23290324739/THRI-Desktop-Top-970_0__container__"
-                    // style={{ border: "0pt none", width: 970, height: 0 }}
-                  />
-                </div>
+                  data-google-query-id="CIvj_oqdzJADFSKnrAIdHXYwgQ"
+                ></div>
               </div>
             </div>
           </div>
@@ -227,7 +219,7 @@ const Article = () => {
                 <div className="Stories_heroImgCont__wemPS">
                   <div className="pos-rel-full">
                     <img
-                      alt="Dulquer Salmaan talks about surpassing expectations with 'Lokah'"
+                      alt="Natasha Poonawalla and her McLaren 720s"
                       loading="lazy"
                       decoding="async"
                       data-nimg="fill"
@@ -242,7 +234,7 @@ const Article = () => {
                         color: "transparent",
                       }}
                       sizes="100vw"
-                      srcSet="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Farticle%2F2025-09-15T10%253A54%253A22.589Z-IMG_4145.JPEG&w=1920&q=75"
+                      src="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Feditor-images%2F2025-08-13T08%253A27%253A24.645Z-Inline1.jpg&w=3840&q=75"
                     />
                   </div>
                 </div>
@@ -255,9 +247,9 @@ const Article = () => {
             <div className="col-md-12 text-start">
               <div className="Stories_mainCaption__CKMoz">
                 <span className="Stories_caption__pLYWo">
-                  Dulquer Salmaan talks about surpassing expectations with
-                  'Lokah'
+                  Natasha Poonawalla and her McLaren 720s.
                 </span>
+                <span className="Stories_courtesy__IorTZ">Getty Images</span>
               </div>
             </div>
           </div>
@@ -277,52 +269,37 @@ const Article = () => {
                     >
                       <p style={{ textAlign: "left" }} />
                       <p style={{ textAlign: "left" }}>
-                        <span>In an exclusive conversation with </span>
-                        <span style={{ fontStyle: "italic" }}>
-                          The Hollywood Reporter India
-                        </span>
-                        <span>, </span>
-                        <a
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          href="https://www.hollywoodreporterindia.com/tag/dulquer-salmaan"
-                        >
-                          <span>actor-producer Dulquer Salmaan</span>
-                        </a>
                         <span>
-                          {" "}
-                          opened up about the overwhelming success of{" "}
+                          A celebrity’s car isn’t just a ride — it reveals big
+                          little nuances of their likes and dislikes,
+                          temperament, and even how quickly they’re likely to
+                          get away from a mob. This intrigue isn’t just limited
+                          to Mumbai, the heartland of Hindi cinema; across
+                          India, a passing luxury car sparks similar curiosity.
+                          Whether it’s
                         </span>
                         <a
                           target="_blank"
                           rel="noopener noreferrer"
-                          style={{ fontStyle: "italic" }}
-                          href="https://www.hollywoodreporterindia.com/features/insight/lokah-crosses-200-crore-ranks-4th-among-all-time-malayalam-blockbusters"
+                          href="https://www.hollywoodreporterindia.com/features/interviews/allu-arjun-on-success-stardom-and-the-pushpa-wildfire"
                         >
-                          <span style={{ fontStyle: "italic" }}>
-                            Lokah: Chapter 1 — Chandra
-                          </span>
+                          <span> Allu Arjun</span>
                         </a>
                         <span>
-                          , a film that has not only resonated with Malayalam
-                          audiences but has also broken barriers to become a
-                          pan-India cultural phenomenon.
-                        </span>
-                      </p>
-                      <p style={{ textAlign: "left" }} />
-                      <p style={{ textAlign: "left" }}>
-                        <span>
-                          Reflecting on the project, Dulquer admitted the team
-                          had modest expectations. “This is our seventh
-                          production, and we've always managed to land safe. But
-                          nothing has been like{" "}
-                        </span>
-                        <span style={{ fontStyle: "italic" }}>Lokah</span>
-                        <span>
-                          ,” he said. “Even as an actor, none of my films have
-                          exploded like this. It’s been accepted across
-                          demographics and has now become a part of pop culture.
-                          That’s what's most exciting.”
+                          ’s Rolls Royce Phantom making his presence known on
+                          the streets of Hyderabad or Shraddha Kapoor’s bright
+                          red Lamborghini snaking through the by-lanes of
+                          Bandra, cars have become part-status symbol, part-soft
+                          reveal. With paparazzi stationed outside gyms,
+                          airports or brunch spots, and relentless social media
+                          frenzy (and scrutiny), a celebrity’s choice of car
+                          most certainly goes beyond functionality. It’s
+                          strategic. A vehicle can signal a grand entrance or a
+                          discreet exit, a loud flaunting of wealth or a quieter
+                          accumulation of it. And sometimes, behind a film set,
+                          a cricket pitch or a boardroom, there’s simply a
+                          petrolhead at heart, deeply passionate about the cars
+                          they drive.
                         </span>
                       </p>
                       <div
@@ -344,17 +321,17 @@ const Article = () => {
                             <a
                               className="Stories_relatedPostCard__Chg_m"
                               target="_blank"
-                              href="/features/insight/mammootty-is-moothon-dulquer-salmaan-confirms-he-played-the-character-in-lokah"
+                              href="/features/insight/allu-arjun-announces-sci-fi-movie-with-atlee-makers-drop-announcement-video-when-mass-meets-magic"
                             >
                               <div className="Stories_relatedPostImage__mctc0">
                                 <img
-                                  alt="Mammootty Is Moothon; Dulquer Salmaan Confirms He Played The Character In 'Lokah'"
+                                  alt="Allu Arjun Announces Sci-Fi Movie with Atlee"
                                   loading="lazy"
                                   decoding="async"
                                   data-nimg="fill"
                                   className="imgcover"
                                   sizes="100vw"
-                                  srcSet="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Farticle%2F2025-09-08T06%253A08%253A55.327Z-Untitled%2520design-174.jpg&w=1920&q=75"
+                                  src="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Farticle%2F2025-04-08T08%253A33%253A31.025Z-New%2520Lead2.jpg&w=3840&q=75"
                                   style={{
                                     position: "absolute",
                                     height: "100%",
@@ -370,58 +347,112 @@ const Article = () => {
                                   Insight
                                 </h3>
                                 <h3 className="Stories_card-title__yoKzB mb-0">
-                                  Mammootty Is Moothon: Dulquer Salmaan Confirms
-                                  He Played The Role In 'Lokah Chapter One:
-                                  Chandra'
+                                  Allu Arjun Announces Sci-Fi Movie with Atlee;
+                                  Makers Drop Announcement Video: When Mass
+                                  Meets Magic
                                 </h3>
                               </div>
                             </a>
                           </div>
                         </div>
                       </div>
+
+                      <p style={{ textAlign: "left" }}>
+                        <span>
+                          From plush rides to limited edition sports cars, we
+                          take a look at some of the most talked-about cars
+                          driven by Indian celebrities.
+                        </span>
+                      </p>
                       <PanoramaViewer imageUrl="/panorama.jpeg" />
-                      <div>
-                        <div className="ad-flex-all">
-                          <div
-                            id="div-gpt-ad-stories-middle-68c7ec4d0215019d6ccfd0e0-4"
-                            data-cy="Ad"
-                            className="ad-text"
-                            data-google-query-id="CMDvnL-G3Y8DFbOrZgId-TUq6w"
-                            style={{ marginBottom: 20 }}
-                          >
-                            <div
-                              id="google_ads_iframe_/23290324739/THRI-Desktop-Middle-300_0__container__"
-                              style={{
-                                border: "0pt none",
-                                width: 300,
-                                height: 0,
-                              }}
-                            />
+                      <h2
+                        style={{
+                          textAlign: "left",
+                          fontSize: "34px!important",
+                        }}
+                      >
+                        <span style={{ color: "rgb(0, 0, 0)" }}>
+                          Luxury Cars
+                        </span>
+                      </h2>
+                      <div
+                        style={{
+                          display: "flex",
+                          justifyContent: "center",
+                          width: "100%",
+                          margin: "20px 0",
+                        }}
+                      >
+                        <div
+                          className="Stories_image__Y76tU"
+                          style={{ width: "100%" }}
+                        >
+                          <img
+                            alt="Isha Ambani and her Bentley Arnage R."
+                            loading="lazy"
+                            width={700}
+                            height={475}
+                            decoding="async"
+                            data-nimg={1}
+                            style={{
+                              color: "transparent",
+                              width: "100%",
+                              height: "auto",
+                            }}
+                            sizes="100vw"
+                            src="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Feditor-images%2F2025-08-13T08%253A27%253A24.648Z-Inline2.jpg&w=3840&q=75"
+                          />
+                          <div className="Stories_mainCaption__CKMoz">
+                            <span className="Stories_caption__pLYWo">
+                              Isha Ambani and her Bentley Arnage R.
+                            </span>
+                            <span className="Stories_courtesy__IorTZ">
+                              Getty Images
+                            </span>
                           </div>
                         </div>
                       </div>
+                      <h3
+                        style={{
+                          textAlign: "left",
+                          fontSize: "34px!important",
+                        }}
+                      >
+                        <span style={{ color: "rgb(0, 0, 0)" }}>
+                          Bentley Arnage R
+                        </span>
+                      </h3>
+                      <p style={{ textAlign: "left" }}>
+                        <span>Isha Ambani</span>
+                      </p>
                       <p style={{ textAlign: "left" }}>
                         <span>
-                          Dulquer revealed that the initial projections were far
-                          from optimistic. “Honestly, we were bracing ourselves
-                          for a potential loss. We believed in the film, but
-                          weren’t sure how it would perform commercially,” he
-                          shared. “Buyers weren’t lining up, and we had made
-                          peace with the idea that we might take a hit on the
-                          first film of the franchise.”
+                          Only one of the many luxury wheels parked in the
+                          billionaire heiress’s garage — the Bentley Arnage R is
+                          manufactured in Crewe, England and exudes timeless
+                          elegance.
                         </span>
                       </p>
-                      <p style={{ textAlign: "left" }} />
+                      <h3
+                        style={{
+                          textAlign: "left",
+                          fontSize: "34px!important",
+                        }}
+                      >
+                        <span style={{ color: "rgb(0, 0, 0)" }}>
+                          Maserati Quattroporte
+                        </span>
+                      </h3>
+                      <p style={{ textAlign: "left" }}>
+                        <span>Ajay Devgn </span>
+                      </p>
                       <p style={{ textAlign: "left" }}>
                         <span>
-                          But what followed was nothing short of extraordinary.
-                          From day one, Lokah began receiving rave reviews from
-                          all corners of the country. “I was seeing reactions
-                          from across India. It’s a testament to how audiences
-                          today are open to different languages and storytelling
-                          styles. People gave the film a chance on release day
-                          itself—watched it, reviewed it, made reels about it.
-                          It was surreal.”
+                          A self-admitted car enthusiast, actor-producer Ajay
+                          Devgn’s prized possessions is the Maserati
+                          Quattroporte — an Italian luxury sedan that combines
+                          sleek design with a plush interior and a roaring V6
+                          engine.
                         </span>
                       </p>
                       <div
@@ -443,17 +474,354 @@ const Article = () => {
                             <a
                               className="Stories_relatedPostCard__Chg_m"
                               target="_blank"
-                              href="/features/insight/lokah-michael-and-charlie-to-get-standalone-films-in-the-malayalam-films-universe"
+                              href="/lifestyle/travel/curating-luxury-vacations-who-plans-diljit-dosanjh-tom-holland-and-dua-lipas-trips-in-india"
                             >
                               <div className="Stories_relatedPostImage__mctc0">
                                 <img
-                                  alt=" Tovino Thomas and Dulquer Salmaan "
+                                  alt="Tom Holland and Zendaya in Mumbai; Diljit Dosanjh at Oberoi Sukhvilas Spa Resort."
                                   loading="lazy"
                                   decoding="async"
                                   data-nimg="fill"
                                   className="imgcover"
                                   sizes="100vw"
-                                  srcSet="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Farticle%2F2025-09-15T09%253A47%253A33.289Z-tovino%2520and%2520dulquer.jpg&w=1920&q=75"
+                                  src="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Farticle%2F2025-06-09T09%253A26%253A06.613Z-Lead1.jpg&w=3840&q=75"
+                                  style={{
+                                    position: "absolute",
+                                    height: "100%",
+                                    width: "100%",
+                                    inset: 0,
+                                    objectFit: "cover",
+                                    color: "transparent",
+                                  }}
+                                />
+                              </div>
+                              <div className="w-100 bg-red-100">
+                                <h3 className="Stories_category__PMzs5 mt-0 mb-1">
+                                  Travel
+                                </h3>
+                                <h3 className="Stories_card-title__yoKzB mb-0">
+                                  Curating Luxury Vacations: Who Plans Diljit
+                                  Dosanjh, Tom Holland and Dua Lipa's Trips in
+                                  India?
+                                </h3>
+                              </div>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                      <h3
+                        style={{
+                          textAlign: "left",
+                          fontSize: "34px!important",
+                        }}
+                      >
+                        <span style={{ color: "rgb(0, 0, 0)" }}>BMW X7</span>
+                      </h3>
+                      <p style={{ textAlign: "left" }}>
+                        <span>Kareena Kapoor Khan </span>
+                      </p>
+                      <p style={{ textAlign: "left" }}>
+                        <span>
+                          She doesn’t buy things at sales (those who get it, get
+                          it) and her taste in cars reflects just that. The
+                          actor has amassed quite a collection of luxury cars.
+                          One that stands out is the BMW X7, an SUV that seats
+                          seven and is known for its power, comfort and style.
+                        </span>
+                      </p>
+                      <h3
+                        style={{
+                          textAlign: "left",
+                          fontSize: "34px!important",
+                        }}
+                      >
+                        <span style={{ color: "rgb(0, 0, 0)" }}>
+                          Mercedes-Benz G-Wagon G350d
+                        </span>
+                      </h3>
+                      <p style={{ textAlign: "left" }}>
+                        <span>Orry </span>
+                      </p>
+                      <p style={{ textAlign: "left" }}>
+                        <span>
+                          Spotted: A popular influencer who does his best for a
+                          living, in a Barbie pink [originally white]
+                          Mercedes-Benz G-Wagon G350d — an SUV that boasts
+                          off-roading credentials and, in this case, a flawless{" "}
+                        </span>
+                      </p>
+                      <p style={{ textAlign: "left" }}>
+                        <span>paint job.</span>
+                      </p>
+                      <h3
+                        style={{
+                          textAlign: "left",
+                          fontSize: "34px!important",
+                        }}
+                      >
+                        <span style={{ color: "rgb(0, 0, 0)" }}>
+                          Jaguar XJL
+                        </span>
+                      </h3>
+                      <p style={{ textAlign: "left" }}>
+                        <span>Allu Arjun</span>
+                      </p>
+                      <div>
+                        <div className="ad-flex-all">
+                          <div
+                            id="div-gpt-ad-stories-middle-689c4e323bc3b8556fba1014-21"
+                            data-cy="Ad"
+                            className="ad-text"
+                            data-google-query-id="CPTa_oqdzJADFeOOrAIdYZcezw"
+                            style={{ marginBottom: 20 }}
+                          ></div>
+                        </div>
+                      </div>
+                      <p style={{ textAlign: "left" }}>
+                        <span>
+                          Allu Arjun has serious car game. The flagship sedan of
+                          the Jaguar line up, the XJL occupies a crowning space
+                          in his collection, with its cutting-edge technology,
+                          V6 engine and impeccable craftsmanship.
+                        </span>
+                      </p>
+                      <h3
+                        style={{
+                          textAlign: "left",
+                          fontSize: "34px!important",
+                        }}
+                      >
+                        <span style={{ color: "rgb(0, 0, 0)" }}>
+                          Rolls Royce Ghost
+                        </span>
+                      </h3>
+                      <p style={{ textAlign: "left" }}>
+                        <span>Hrithik Roshan</span>
+                      </p>
+                      <p style={{ textAlign: "left" }}>
+                        <span>
+                          It may not be a sky-blue, vintage convertible (if you
+                          know, you know), but Hrithik Roshan’s Rolls-Royce
+                          Ghost is just as iconic. Touted as one of the most
+                          luxurious sedans in the world, the Ghost is all things
+                          plush and powerful.{" "}
+                        </span>
+                      </p>
+                      <h2
+                        style={{
+                          textAlign: "left",
+                          fontSize: "34px!important",
+                        }}
+                      >
+                        <span style={{ color: "rgb(0, 0, 0)" }}>
+                          Sports Cars
+                        </span>
+                      </h2>
+                      <h3
+                        style={{
+                          textAlign: "left",
+                          fontSize: "34px!important",
+                        }}
+                      >
+                        <span style={{ color: "rgb(0, 0, 0)" }}>Audi R8</span>
+                      </h3>
+                      <p style={{ textAlign: "left" }}>
+                        <span>Ranbir Kapoor </span>
+                      </p>
+                      <p style={{ textAlign: "left" }}>
+                        <span>
+                          Among Ranbir Kapoor’s enviable garage line-up, the
+                          Audi R8 stands out: where sharp design meets
+                          cutting-edge tech. It’s fast, thrilling and every bit
+                          as luxe as it looks.
+                        </span>
+                      </p>
+                      <div
+                        style={{
+                          display: "flex",
+                          justifyContent: "center",
+                          width: "100%",
+                          margin: "20px 0",
+                        }}
+                      >
+                        <div className="Stories_relatedPostWrapper__sQzlS">
+                          <h2 className="Stories_relatedPostHeading__7h_ax">
+                            You may also like
+                          </h2>
+                          <div
+                            className="Stories_row__bZ032"
+                            style={{ width: "100%" }}
+                          >
+                            <a
+                              className="Stories_relatedPostCard__Chg_m"
+                              target="_blank"
+                              href="/lifestyle/food/what-do-ranbir-kapoor-mahesh-babu-janhvi-kapoor-and-alia-bhatt-eat"
+                            >
+                              <div className="Stories_relatedPostImage__mctc0">
+                                <img
+                                  alt="Chef Harsh Dixit."
+                                  loading="lazy"
+                                  decoding="async"
+                                  data-nimg="fill"
+                                  className="imgcover"
+                                  sizes="100vw"
+                                  src="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Farticle%2F2025-07-29T08%253A54%253A29.824Z-Lead.jpg&w=3840&q=75"
+                                  style={{
+                                    position: "absolute",
+                                    height: "100%",
+                                    width: "100%",
+                                    inset: 0,
+                                    objectFit: "cover",
+                                    color: "transparent",
+                                  }}
+                                />
+                              </div>
+                              <div className="w-100 bg-red-100">
+                                <h3 className="Stories_category__PMzs5 mt-0 mb-1">
+                                  Food
+                                </h3>
+                                <h3 className="Stories_card-title__yoKzB mb-0">
+                                  What Do Ranbir Kapoor, Mahesh Babu, Janhvi
+                                  Kapoor and Alia Bhatt Eat? Here Are Private
+                                  Chef Harsh Dixit's Culinary Inspirations and
+                                  Monsoon Favourites
+                                </h3>
+                              </div>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                      <h3
+                        style={{
+                          textAlign: "left",
+                          fontSize: "34px!important",
+                        }}
+                      >
+                        <span style={{ color: "rgb(0, 0, 0)" }}>
+                          Lamborghini Huracan Tecnica
+                        </span>
+                      </h3>
+                      <p style={{ textAlign: "left" }}>
+                        <span>Shraddha Kapoor </span>
+                      </p>
+                      <p style={{ textAlign: "left" }}>
+                        <span>
+                          Spotted a bright red Lamborghini Huracan Tenica,
+                          zooming through the streets of Mumbai? Chances are you
+                          just spotted Shraddha Kapoor. The car was launched as
+                          a limited-edition model in 2023 to mark Lamborghini’s
+                          60th anniversary — with only 60 units manufactured
+                          globally.
+                        </span>
+                      </p>
+                      <h3
+                        style={{
+                          textAlign: "left",
+                          fontSize: "34px!important",
+                        }}
+                      >
+                        <span style={{ color: "rgb(0, 0, 0)" }}>
+                          McLaren 720s
+                        </span>
+                      </h3>
+                      <p style={{ textAlign: "left" }}>
+                        <span>Natasha Poonawalla </span>
+                      </p>
+                      <p style={{ textAlign: "left" }}>
+                        <span>
+                          Her taste is impeccable in fashion. It’s also
+                          impeccable in cars. Her impressive car collection
+                          boasts the McLaren 720s. Often considered to be the
+                          ‘ultimate supercar,’ it is the only right-hand drive
+                          Mclaren 720s in India.
+                        </span>
+                      </p>
+                      <h3
+                        style={{
+                          textAlign: "left",
+                          fontSize: "34px!important",
+                        }}
+                      >
+                        <span style={{ color: "rgb(0, 0, 0)" }}>
+                          Porsche Cayman
+                        </span>
+                      </h3>
+                      <p style={{ textAlign: "left" }}>
+                        <span>Badshah</span>
+                      </p>
+                      <p style={{ textAlign: "left" }}>
+                        <span>
+                          The Punjabi hitmaker often appears with one too many
+                          luxurious cars in his music videos. But his collection
+                          off the sets also commands our attention. Among his
+                          favourites? A grey Porsche 718 Cayman — a high-key
+                          head turner.
+                        </span>
+                      </p>
+                      <div
+                        style={{
+                          display: "flex",
+                          justifyContent: "center",
+                          width: "100%",
+                          margin: "20px 0",
+                        }}
+                      >
+                        <div className="Stories_relatedPostWrapper__sQzlS">
+                          <h2 className="Stories_relatedPostHeading__7h_ax">
+                            You may also like
+                          </h2>
+                          <div
+                            className="Stories_row__bZ032"
+                            style={{ width: "100%" }}
+                          >
+                            <a
+                              className="Stories_relatedPostCard__Chg_m"
+                              target="_blank"
+                              href="/features/interviews/exclusive-prabhas-on-his-three-film-deal-with-hombale-planning-more-projects-together"
+                            >
+                              <div className="Stories_relatedPostImage__mctc0">
+                                <img
+                                  alt="Prabhas with Vijay Kiragandur"
+                                  loading="lazy"
+                                  decoding="async"
+                                  data-nimg="fill"
+                                  className="imgcover"
+                                  sizes="100vw"
+                                  src="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Farticle%2F2025-07-15T10%253A39%253A53.528Z-Untitled%2520design-58.jpg&w=3840&q=75"
+                                  style={{
+                                    position: "absolute",
+                                    height: "100%",
+                                    width: "100%",
+                                    inset: 0,
+                                    objectFit: "cover",
+                                    color: "transparent",
+                                  }}
+                                />
+                              </div>
+                              <div className="w-100 bg-red-100">
+                                <h3 className="Stories_category__PMzs5 mt-0 mb-1">
+                                  Interviews
+                                </h3>
+                                <h3 className="Stories_card-title__yoKzB mb-0">
+                                  Exclusive | Prabhas On His Three-Film Deal
+                                  With Hombale: Planning More Projects Together
+                                </h3>
+                              </div>
+                            </a>
+                            <a
+                              className="Stories_relatedPostCard__Chg_m"
+                              target="_blank"
+                              href="/features/insight/dhurandhar-ranveer-singh-roars-in-aditya-dhars-next-film-to-clash-with-prabhas-the-raja-saab"
+                            >
+                              <div className="Stories_relatedPostImage__mctc0">
+                                <img
+                                  alt="Ranveer Singh in 'Dhurandhar'"
+                                  loading="lazy"
+                                  decoding="async"
+                                  data-nimg="fill"
+                                  className="imgcover"
+                                  sizes="100vw"
+                                  src="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Farticle%2F2025-07-07T03%253A29%253A22.437Z-Untitled%2520design_20250707_085834_0000.png&w=3840&q=75"
                                   style={{
                                     position: "absolute",
                                     height: "100%",
@@ -469,80 +837,260 @@ const Article = () => {
                                   Insight
                                 </h3>
                                 <h3 className="Stories_card-title__yoKzB mb-0">
-                                  'Lokah': Michael and Charlie to Get Standalone
-                                  Films in The Malayalam Film's Universe?
+                                  'Dhurandhar': Ranveer Singh Roars in Aditya
+                                  Dhar's Next; Film Set To Clash with
+                                  Prabhas-Starrer 'The Raja Saab'
                                 </h3>
                               </div>
                             </a>
                           </div>
                         </div>
                       </div>
-                      <p style={{ textAlign: "left" }}>
-                        <span>
-                          The actor-producer admitted that the magnitude of the
-                          film's success took the entire team by surprise. “We
-                          were all in disbelief. It just blew up. And suddenly
-                          the conversation shifted from ‘will it work?’ to ‘what
-                          do we do about the next one?’,” he laughed. “It’s
-                          exciting, but yeah—no pressure!”
+                      <h3
+                        style={{
+                          textAlign: "left",
+                          fontSize: "34px!important",
+                        }}
+                      >
+                        <span style={{ color: "rgb(0, 0, 0)" }}>
+                          Lamborghini Aventador{" "}
                         </span>
+                      </h3>
+                      <p style={{ textAlign: "left" }}>
+                        <span>Prabhas </span>
                       </p>
                       <div>
                         <div className="ad-flex-all">
                           <div
-                            id="div-gpt-ad-stories-middle-68c7ec4d0215019d6ccfd0e0-9"
+                            id="div-gpt-ad-stories-middle-689c4e323bc3b8556fba1014-42"
                             data-cy="Ad"
                             className="ad-text"
-                            data-google-query-id="CJOZnr-G3Y8DFTGkZgIddxc2bw"
+                            data-google-query-id="CMv6_oqdzJADFSyQrAId5EEdQw"
                             style={{ marginBottom: 20 }}
-                          >
-                            <div
-                              id="google_ads_iframe_/23290324739/THRI-Desktop-Middle-300_1__container__"
-                              style={{
-                                border: "0pt none",
-                                width: 300,
-                                height: 0,
-                              }}
-                            />
+                          ></div>
+                        </div>
+                      </div>
+                      <p style={{ textAlign: "left" }}>
+                        <span>
+                          One of India’s highest paid actors, Prabhas is the
+                          proud owner of the sleek Lamborghini Aventador, an
+                          Italian thoroughbred flaunting high power and
+                          thrilling speeds.
+                        </span>
+                      </p>
+                      <h2
+                        style={{
+                          textAlign: "left",
+                          fontSize: "34px!important",
+                        }}
+                      >
+                        <span style={{ color: "rgb(0, 0, 0)" }}>
+                          Vintage Cars
+                        </span>
+                      </h2>
+                      <h3
+                        style={{
+                          textAlign: "left",
+                          fontSize: "34px!important",
+                        }}
+                      >
+                        <span style={{ color: "rgb(0, 0, 0)" }}>
+                          Pontiac Firebird
+                        </span>
+                        <span style={{ fontWeight: "bold" }}> </span>
+                      </h3>
+                      <p style={{ textAlign: "left" }}>
+                        <span>M.S. Dhoni</span>
+                      </p>
+                      <p style={{ textAlign: "left" }}>
+                        <span>
+                          He displayed sheer class and perfection on the field.
+                          He has penchant for it off it too. Known for his
+                          collection of bikes, Dhoni is also a vintage car
+                          enthusiast. When India’s “Captain Cool” announced his
+                          retirement from cricket in 2020, he gifted himself the
+                          Pontiac Firebird — an American automobile with a
+                          left-hand drive, originally manufactured in the late
+                          1960s.
+                        </span>
+                      </p>
+                      <div
+                        style={{
+                          display: "flex",
+                          justifyContent: "center",
+                          width: "100%",
+                          margin: "20px 0",
+                        }}
+                      >
+                        <div
+                          className="Stories_image__Y76tU"
+                          style={{ width: "100%" }}
+                        >
+                          <img
+                            alt="Jackie Shroff with his SS Jaguar 100"
+                            loading="lazy"
+                            width={700}
+                            height={475}
+                            decoding="async"
+                            data-nimg={1}
+                            style={{
+                              color: "transparent",
+                              width: "100%",
+                              height: "auto",
+                            }}
+                            sizes="100vw"
+                            src="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Feditor-images%2F2025-08-13T08%253A27%253A24.651Z-Inline3.jpg&w=3840&q=75"
+                          />
+                          <div className="Stories_mainCaption__CKMoz">
+                            <span className="Stories_caption__pLYWo" />
+                            <span className="Stories_courtesy__IorTZ">
+                              Getty Images
+                            </span>
                           </div>
                         </div>
                       </div>
-                      <p style={{ textAlign: "left" }} />
+                      <h3
+                        style={{
+                          textAlign: "left",
+                          fontSize: "34px!important",
+                        }}
+                      >
+                        <span style={{ color: "rgb(0, 0, 0)" }}>
+                          SS Jaguar 100
+                        </span>
+                      </h3>
                       <p style={{ textAlign: "left" }}>
-                        <span>As </span>
-                        <span style={{ fontStyle: "italic" }}>Lokah </span>
+                        <span>Jackie Shroff</span>
+                      </p>
+                      <p style={{ textAlign: "left" }}>
                         <span>
-                          continues to dominate conversations, Dulquer's journey
-                          as a risk-taking producer and actor cements his place
-                          as one of Indian cinema’s most dynamic forces.
+                          He may not be known for his car collection, but
+                          Shroff’s SS Jaguar 100 is an undeniable showstopper.
+                          Produced only between 1936 and 1939, this iconic
+                          vintage model makes us want to say, “Bhidu, give us a
+                          ride?”
+                        </span>
+                      </p>
+                      <h3
+                        style={{
+                          textAlign: "left",
+                          fontSize: "34px!important",
+                        }}
+                      >
+                        <span style={{ color: "rgb(0, 0, 0)" }}>
+                          Ford Prefect
+                        </span>
+                      </h3>
+                      <p style={{ textAlign: "left" }}>
+                        <span>Amitabh Bachchan </span>
+                      </p>
+                      <p style={{ textAlign: "left" }}>
+                        <span>
+                          The Ford Prefect was one of the first cars owned by
+                          the Bachchan family in the 1950s, but was eventually
+                          sold. Years later, this model, which remained in
+                          production till 1961, was gifted to Amitabh Bachchan
+                          by a friend who had heard about the actor’s childhood
+                          memories with the car. Talk about a full-circle
+                          moment.
+                        </span>
+                      </p>
+                      <div
+                        style={{
+                          display: "flex",
+                          justifyContent: "center",
+                          width: "100%",
+                          margin: "20px 0",
+                        }}
+                      >
+                        <div
+                          className="Stories_image__Y76tU"
+                          style={{ width: "100%" }}
+                        >
+                          <img
+                            alt="Adar Poonawalla and his Rolls Royce Phantom Series I."
+                            loading="lazy"
+                            width={700}
+                            height={475}
+                            decoding="async"
+                            data-nimg={1}
+                            style={{
+                              color: "transparent",
+                              width: "100%",
+                              height: "auto",
+                            }}
+                            sizes="100vw"
+                            src="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Feditor-images%2F2025-08-13T08%253A26%253A44.663Z-Lead.jpg&w=3840&q=75"
+                          />
+                          <div className="Stories_mainCaption__CKMoz">
+                            <span className="Stories_caption__pLYWo">
+                              Adar Poonawalla and his Rolls Royce Phantom Series
+                              I.
+                            </span>
+                            <span className="Stories_courtesy__IorTZ">
+                              Getty Images
+                            </span>
+                          </div>
+                        </div>
+                      </div>
+                      <h3
+                        style={{
+                          textAlign: "left",
+                          fontSize: "34px!important",
+                        }}
+                      >
+                        <span style={{ color: "rgb(0, 0, 0)" }}>
+                          Rolls Royce Phantom Series I
+                        </span>
+                      </h3>
+                      <p style={{ textAlign: "left" }}>
+                        <span>Adar Poonawalla </span>
+                      </p>
+                      <p style={{ textAlign: "left" }}>
+                        <span>
+                          The business tycoon has an admiration for timeless
+                          craftsmanship as is evident by his maroon-and-gold,
+                          vintage Rolls Royce Phantom Series I, which was in
+                          production from 1925 until 1929, when it was replaced
+                          by the Phantom II.
                         </span>
                       </p>
                       <p style={{ textAlign: "left" }} />
                       <p style={{ textAlign: "left" }}>
                         <span
-                          style={{ fontWeight: "bold", fontStyle: "italic" }}
+                          style={{ color: "rgb(0, 0, 0)", fontStyle: "italic" }}
                         >
-                          Watch out for our full interview with the actor,
-                          dropping at 8 PM tonight on{" "}
+                          To read more exclusive stories from The Hollywood
+                          Reporter India's August 2025 print issue, pick up a
+                          copy of the magazine from your nearest book store or
+                          newspaper stand.
+                        </span>
+                      </p>
+                      <p style={{ textAlign: "left" }} />
+                      <p style={{ textAlign: "left" }}>
+                        <span
+                          style={{ color: "rgb(0, 0, 0)", fontStyle: "italic" }}
+                        >
+                          To buy the digital issue of the{" "}
+                        </span>
+                        <span style={{ color: "black", fontStyle: "italic" }}>
+                          magazine,{" "}
                         </span>
                         <a
                           target="_blank"
                           rel="nofollow"
-                          style={{ fontWeight: "bold", fontStyle: "italic" }}
-                          href="https://www.youtube.com/@HollywoodReporterIndia"
+                          style={{ color: "black", fontStyle: "italic" }}
+                          href="https://www.magzter.com/IN/Business-Media-Pvt-Ltd/The-Hollywood-Reporter-India/Entertainment/"
                         >
-                          <span
-                            style={{ fontWeight: "bold", fontStyle: "italic" }}
-                          >
-                            The Hollywood Reporter India's YouTube channel
+                          <span style={{ color: "black", fontStyle: "italic" }}>
+                            please click here
                           </span>
                         </a>
-                        <span
-                          style={{ fontWeight: "bold", fontStyle: "italic" }}
-                        >
+                        <span style={{ color: "black", fontStyle: "italic" }}>
                           .
                         </span>
                       </p>
+                      <p style={{ textAlign: "left" }} />
                     </div>
                   </div>
                 </div>
@@ -552,12 +1100,18 @@ const Article = () => {
                     <div className="Stories_breadcumSec__5W47j">
                       <ol className="Stories_breadcrumb__GxI6O">
                         <li className="Stories_breadcrumb-item__0eUTU">
-                          <a href="/tag/dulquer-salmaan">Dulquer Salmaan</a>
+                          <a href="/tag/south-indian-cinema">
+                            South Indian Cinema
+                          </a>
                         </li>
                         <li className="Stories_breadcrumb-item__0eUTU">
-                          <a href="/tag/lokah-chapter-1-chandra">
-                            Lokah Chapter 1: Chandra
-                          </a>
+                          <a href="/tag/hindi-cinema">hindi cinema</a>
+                        </li>
+                        <li className="Stories_breadcrumb-item__0eUTU">
+                          <a href="/tag/indian-cinema">indian cinema</a>
+                        </li>
+                        <li className="Stories_breadcrumb-item__0eUTU">
+                          <a href="/tag/celebrity-cars">Celebrity Cars</a>
                         </li>
                       </ol>
                     </div>
@@ -569,17 +1123,12 @@ const Article = () => {
             <div className="col-md-4 ln-cont">
               <div className="ad-flex-all">
                 <div
-                  id="div-gpt-ad-stories-rhs-300x250-68c7ec4d0215019d6ccfd0e0"
+                  id="div-gpt-ad-stories-rhs-300x250-689c4e323bc3b8556fba1014"
                   data-cy="Ad"
                   className="ad-text"
-                  data-google-query-id="CKrwn7-G3Y8DFV2kZgIdqYoEGg"
+                  data-google-query-id="CN2E_4qdzJADFeucrAIdpvAPQQ"
                   style={{ marginBottom: 20 }}
-                >
-                  <div
-                    id="google_ads_iframe_/23290324739/THRI-Desktop-RHS-300_0__container__"
-                    style={{ border: "0pt none", width: 300, height: 0 }}
-                  />
-                </div>
+                ></div>
               </div>
               <div className="row mob-hidden">
                 <div className="col-md-12">
@@ -588,7 +1137,7 @@ const Article = () => {
                 <div className="col-md-12">
                   <a
                     className="side-card h-par updated"
-                    href="/features/insight/what-to-watch-this-week-the-bads-of-bollywood-jolly-llb-3-a-big-bold-beautiful-journey-and-more"
+                    href="/lifestyle/fashion/what-regina-cassandra-siddhartha-shankar-mozez-singh-and-aishwarya-sonar-wear-to-work"
                   >
                     <div className="image h100">
                       <img
@@ -598,7 +1147,7 @@ const Article = () => {
                         data-nimg="fill"
                         className="imgcover"
                         sizes="100vw"
-                        srcSet="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Farticle%2F2025-09-16T09%253A17%253A09.759Z-what%2520to%2520watch%2520%25282%2529.jpg&w=1920&q=75"
+                        src="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Farticle%2F2025-10-23T11%253A05%253A33.484Z-Lead.jpg&w=3840&q=75"
                         style={{
                           position: "absolute",
                           height: "100%",
@@ -610,18 +1159,18 @@ const Article = () => {
                     </div>
                     <div className="content">
                       <div className="d-flex flex-columnn align-items-center gap-2">
-                        <span className="category">Insight</span>
-                        <span className="timeline">SEP 16, 2025</span>
+                        <span className="category">Fashion</span>
+                        <span className="timeline">OCT 24, 2025</span>
                       </div>
                       <h3 className="card-title">
-                        What to Watch This Week: 'The Ba***ds of Bollywood,'
-                        'Jolly LLB 3,' 'A Big Bold Beautiful Journey' and More
+                        On-Set Wardrobes: What Regina Cassandra, Siddhartha
+                        Shankar, Mozez Singh and Aishwarya Sonar Wear To Work
                       </h3>
                     </div>
                   </a>
                   <a
                     className="side-card h-par updated"
-                    href="/features/insight/we-wrote-omkara-in-eighteen-days-abhishek-chaubey-on-his-journey-with-vishal-bhardwaj"
+                    href="/lifestyle/travel/travel-like-karishma-tanna-how-the-actor-curated-an-unforgettable-vacation-in-croatia"
                   >
                     <div className="image h100">
                       <img
@@ -631,7 +1180,7 @@ const Article = () => {
                         data-nimg="fill"
                         className="imgcover"
                         sizes="100vw"
-                        srcSet="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Farticle%2F2025-09-16T09%253A30%253A55.819Z-IMG_4162.JPEG&w=1920&q=75"
+                        src="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Farticle%2F2025-10-19T06%253A24%253A31.600Z-Untitled%2520design_20251019_113040_0000.png&w=3840&q=75"
                         style={{
                           position: "absolute",
                           height: "100%",
@@ -643,18 +1192,18 @@ const Article = () => {
                     </div>
                     <div className="content">
                       <div className="d-flex flex-columnn align-items-center gap-2">
-                        <span className="category">Insight</span>
-                        <span className="timeline">SEP 16, 2025</span>
+                        <span className="category">Travel</span>
+                        <span className="timeline">OCT 20, 2025</span>
                       </div>
                       <h3 className="card-title">
-                        Abhishek Chaubey on His Journey With Vishal Bhardwaj: We
-                        Wrote 'Omkara' In Eighteen Days
+                        Travel Like Karishma Tanna: How The Actor Curated an
+                        Unforgettable Vacation in Croatia
                       </h3>
                     </div>
                   </a>
                   <a
                     className="side-card h-par updated"
-                    href="/features/interviews/sharmila-tagore-interview-on-stardom-today-and-wanting-to-play-a-villainous-character-next"
+                    href="/lifestyle/fashion/vikram-phadnis-is-celebrating-35-yearsand-finally-making-his-hindi-film-debut"
                   >
                     <div className="image h100">
                       <img
@@ -664,7 +1213,7 @@ const Article = () => {
                         data-nimg="fill"
                         className="imgcover"
                         sizes="100vw"
-                        srcSet="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Feditor-images%2F2025-09-16T08%253A13%253A18.276Z-Lead.jpg&w=1920&q=75"
+                        src="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Farticle%2F2025-10-14T08%253A57%253A36.966Z-1.jpg&w=3840&q=75"
                         style={{
                           position: "absolute",
                           height: "100%",
@@ -676,19 +1225,18 @@ const Article = () => {
                     </div>
                     <div className="content">
                       <div className="d-flex flex-columnn align-items-center gap-2">
-                        <span className="category">Interviews</span>
-                        <span className="timeline">SEP 16, 2025</span>
+                        <span className="category">Fashion</span>
+                        <span className="timeline">OCT 14, 2025</span>
                       </div>
                       <h3 className="card-title">
-                        Sharmila Tagore on Stardom Today and Wanting to Play a
-                        'Villainous' Character Next: 'Villains, Too, Sometimes
-                        Have Much To Say...'
+                        Interview | Vikram Phadnis On Celebrating 35 Years and
+                        Making His Hindi Film Debut
                       </h3>
                     </div>
                   </a>
                   <a
                     className="side-card h-par updated"
-                    href="/features/insight/delhi-high-court-to-rule-on-karan-johars-personality-rights-plea-on-september-17"
+                    href="/lifestyle/travel/the-bicester-collection-europes-villages-of-style-flavor-and-discovery"
                   >
                     <div className="image h100">
                       <img
@@ -698,7 +1246,7 @@ const Article = () => {
                         data-nimg="fill"
                         className="imgcover"
                         sizes="100vw"
-                        srcSet="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Fbms-new%2Farticle%2F-2024-09-21T11%253A15%253A29.957Z-Lead1-KJ.jpg&w=1920&q=75"
+                        src="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Farticle%2F2025-10-10T09%253A30%253A37.505Z-Bicester.jpg&w=3840&q=75"
                         style={{
                           position: "absolute",
                           height: "100%",
@@ -709,19 +1257,25 @@ const Article = () => {
                       />
                     </div>
                     <div className="content">
+                      <div
+                        className="sponsored-tag"
+                        style={{ lineHeight: 1, fontWeight: 700 }}
+                      >
+                        Sponsored
+                      </div>
                       <div className="d-flex flex-columnn align-items-center gap-2">
-                        <span className="category">Insight</span>
-                        <span className="timeline">SEP 16, 2025</span>
+                        <span className="category">Travel</span>
+                        <span className="timeline">OCT 10, 2025</span>
                       </div>
                       <h3 className="card-title">
-                        Delhi High Court to Rule on Karan Johar’s Personality
-                        Rights Plea on September 17
+                        The Bicester Collection: Europe’s Villages of Style,
+                        Flavor, and Discovery
                       </h3>
                     </div>
                   </a>
                   <a
                     className="side-card h-par updated"
-                    href="/features/insight/ustaad-bhagat-singh-the-pawan-kalyan-movie-completes-filming-sreeleela"
+                    href="/lifestyle/fashion/gurfateh-pirzada-on-neels-style-from-call-me-bae-and-why-jacob-elordi-inspires-him"
                   >
                     <div className="image h100">
                       <img
@@ -731,7 +1285,7 @@ const Article = () => {
                         data-nimg="fill"
                         className="imgcover"
                         sizes="100vw"
-                        srcSet="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Farticle%2F2025-09-16T06%253A43%253A53.306Z-Untitled%2520design-185.jpg&w=1920&q=75"
+                        src="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Farticle%2F2025-10-09T05%253A50%253A49.207Z-Lead.jpg&w=3840&q=75"
                         style={{
                           position: "absolute",
                           height: "100%",
@@ -743,18 +1297,18 @@ const Article = () => {
                     </div>
                     <div className="content">
                       <div className="d-flex flex-columnn align-items-center gap-2">
-                        <span className="category">Insight</span>
-                        <span className="timeline">SEP 16, 2025</span>
+                        <span className="category">Fashion</span>
+                        <span className="timeline">OCT 10, 2025</span>
                       </div>
                       <h3 className="card-title">
-                        'Ustaad Bhagat Singh': The Pawan Kalyan Movie Wraps Up
-                        Filming
+                        Gurfateh Pirzada on Neel's Style From 'Call Me Bae' And
+                        Why Jacob Elordi Inspires Him
                       </h3>
                     </div>
                   </a>
                   <a
                     className="side-card h-par updated"
-                    href="/features/interviews/bobby-deol-on-the-bads-of-bollywood-and-why-aryan-khan-is-a-good-actor-he-looks-like-his-father-but-hes-different"
+                    href="/lifestyle/fashion/from-deepika-padukone-to-angela-bassett-heres-why-jj-valaya-has-been-couturier-to-the-stars-since-1992"
                   >
                     <div className="image h100">
                       <img
@@ -764,7 +1318,7 @@ const Article = () => {
                         data-nimg="fill"
                         className="imgcover"
                         sizes="100vw"
-                        srcSet="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Farticle%2F2025-09-16T03%253A35%253A17.756Z-Untitled%2520design_20250916_090438_0000.png&w=1920&q=75"
+                        src="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Farticle%2F2025-10-06T07%253A45%253A51.916Z-Lead.jpg&w=3840&q=75"
                         style={{
                           position: "absolute",
                           height: "100%",
@@ -776,19 +1330,18 @@ const Article = () => {
                     </div>
                     <div className="content">
                       <div className="d-flex flex-columnn align-items-center gap-2">
-                        <span className="category">Interviews</span>
-                        <span className="timeline">SEP 16, 2025</span>
+                        <span className="category">Fashion</span>
+                        <span className="timeline">OCT 6, 2025</span>
                       </div>
                       <h3 className="card-title">
-                        Bobby Deol on 'The Ba***ds of Bollywood' and Why Aryan
-                        Khan is a Good Actor: 'He Looks Like His Father, But
-                        He's Different'
+                        From Deepika Padukone to Angela Bassett, Here's Why J.J.
+                        Valaya has Been Couturier to the Stars Since 1992
                       </h3>
                     </div>
                   </a>
                   <a
                     className="side-card h-par updated"
-                    href="/features/insight/lokah-director-dominic-arun-on-franchises-future-we-know-how-this-is-going-to-end"
+                    href="/lifestyle/food/from-ananya-panday-to-suhana-khan-everyones-talking-about-gaijin-where-tokyo-meets-mumbai"
                   >
                     <div className="image h100">
                       <img
@@ -798,7 +1351,7 @@ const Article = () => {
                         data-nimg="fill"
                         className="imgcover"
                         sizes="100vw"
-                        srcSet="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Farticle%2F2025-09-16T05%253A53%253A11.244Z-IMG_4155.JPEG&w=1920&q=75"
+                        src="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Farticle%2F2025-10-02T06%253A42%253A18.807Z-Untitled%2520design%2520%25284%2529.jpg&w=3840&q=75"
                         style={{
                           position: "absolute",
                           height: "100%",
@@ -810,18 +1363,18 @@ const Article = () => {
                     </div>
                     <div className="content">
                       <div className="d-flex flex-columnn align-items-center gap-2">
-                        <span className="category">Insight</span>
-                        <span className="timeline">SEP 16, 2025</span>
+                        <span className="category">Food</span>
+                        <span className="timeline">OCT 2, 2025</span>
                       </div>
                       <h3 className="card-title">
-                        'Lokah' Director Dominic Arun on Franchise's Future: 'We
-                        Know How This Is Going to End'
+                        Everyone’s Talking About Gaijin, Where Tokyo Meets
+                        Mumbai
                       </h3>
                     </div>
                   </a>
                   <a
                     className="side-card h-par updated"
-                    href="/features/insight/vimukt-in-search-of-the-sky-wins-netpac-award-at-tiff-2025"
+                    href="/lifestyle/interiors/shah-rukh-khan-to-ranveer-singh-everything-to-know-about-actors-vanity-vans-in-bollywood"
                   >
                     <div className="image h100">
                       <img
@@ -831,7 +1384,7 @@ const Article = () => {
                         data-nimg="fill"
                         className="imgcover"
                         sizes="100vw"
-                        srcSet="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Farticle%2F2025-09-12T11%253A32%253A37.678Z-IMG_4087.JPEG&w=1920&q=75"
+                        src="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Farticle%2F2025-09-29T10%253A02%253A34.200Z-New_Lead2.jpg&w=3840&q=75"
                         style={{
                           position: "absolute",
                           height: "100%",
@@ -843,18 +1396,18 @@ const Article = () => {
                     </div>
                     <div className="content">
                       <div className="d-flex flex-columnn align-items-center gap-2">
-                        <span className="category">Insight</span>
-                        <span className="timeline">SEP 16, 2025</span>
+                        <span className="category">Interiors</span>
+                        <span className="timeline">SEP 29, 2025</span>
                       </div>
                       <h3 className="card-title">
-                        Vimukt (In Search of the Sky) Wins NETPAC Award at TIFF
-                        2025{" "}
+                        Shah Rukh Khan to Ranveer Singh: Everything to Know
+                        About Actors' Vanity Vans in Bollywood
                       </h3>
                     </div>
                   </a>
                   <a
                     className="side-card h-par updated"
-                    href="/features/insight/lokah-star-kalyani-priyadarshan-shares-her-father-priyardarshans-reaction-dont-let-success-get-to-your-head"
+                    href="/lifestyle/travel/inside-dhvani-bhanushalis-dreamy-italy-trip-rome-amalfi-milan-and-more"
                   >
                     <div className="image h100">
                       <img
@@ -864,7 +1417,7 @@ const Article = () => {
                         data-nimg="fill"
                         className="imgcover"
                         sizes="100vw"
-                        srcSet="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Farticle%2F2025-09-15T12%253A06%253A12.104Z-IMG_4149.JPEG&w=1920&q=75"
+                        src="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Feditor-images%2F2025-09-23T07%253A09%253A30.710Z-Lead.jpg&w=3840&q=75"
                         style={{
                           position: "absolute",
                           height: "100%",
@@ -876,19 +1429,18 @@ const Article = () => {
                     </div>
                     <div className="content">
                       <div className="d-flex flex-columnn align-items-center gap-2">
-                        <span className="category">Insight</span>
-                        <span className="timeline">SEP 15, 2025</span>
+                        <span className="category">Travel</span>
+                        <span className="timeline">SEP 29, 2025</span>
                       </div>
                       <h3 className="card-title">
-                        'Lokah' Star Kalyani Priyadarshan on Her Father’s
-                        Reaction To Film: 'He messaged Me — Don’t Let Success
-                        Get To Your Head'
+                        Inside Dhvani Bhanushali’s Dreamy Italy Trip: Rome,
+                        Amalfi, Milan and More
                       </h3>
                     </div>
                   </a>
                   <a
                     className="side-card h-par updated"
-                    href="/features/insight/lokah-michael-and-charlie-to-get-standalone-films-in-the-malayalam-films-universe"
+                    href="/lifestyle/fashion/alia-bhatt-revisits-90s-gucci-by-tom-ford-at-the-bads-of-bollywood-premiere"
                   >
                     <div className="image h100">
                       <img
@@ -898,7 +1450,7 @@ const Article = () => {
                         data-nimg="fill"
                         className="imgcover"
                         sizes="100vw"
-                        srcSet="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Farticle%2F2025-09-15T09%253A47%253A33.289Z-tovino%2520and%2520dulquer.jpg&w=1920&q=75"
+                        src="https://www.hollywoodreporterindia.com/_next/image?url=https%3A%2F%2Fcdn.hollywoodreporterindia.com%2Farticle%2F2025-09-18T09%253A22%253A33.234Z-WhatsApp%2520Image%25202025-09-18%2520at%25202.52.17%2520PM.jpeg&w=3840&q=75"
                         style={{
                           position: "absolute",
                           height: "100%",
@@ -910,12 +1462,12 @@ const Article = () => {
                     </div>
                     <div className="content">
                       <div className="d-flex flex-columnn align-items-center gap-2">
-                        <span className="category">Insight</span>
-                        <span className="timeline">SEP 15, 2025</span>
+                        <span className="category">Fashion</span>
+                        <span className="timeline">SEP 18, 2025</span>
                       </div>
                       <h3 className="card-title">
-                        'Lokah': Michael and Charlie to Get Standalone Films in
-                        The Malayalam Film's Universe?
+                        Alia Bhatt Revisits ’90s Gucci by Tom Ford at 'The
+                        Ba***ds of Bollywood' Premiere
                       </h3>
                     </div>
                   </a>
@@ -923,17 +1475,12 @@ const Article = () => {
               </div>
               <div className="ad-flex-all">
                 <div
-                  id="div-gpt-ad-stories-rhs-300x600-68c7ec4d0215019d6ccfd0e0"
+                  id="div-gpt-ad-stories-rhs-300x600-689c4e323bc3b8556fba1014"
                   data-cy="Ad"
                   className="ad-text"
-                  data-google-query-id="CJi3ob-G3Y8DFUijZgIdExUS7Q"
+                  data-google-query-id="COT__oqdzJADFfmKrAIddMIVcQ"
                   style={{ marginBottom: 20 }}
-                >
-                  <div
-                    id="google_ads_iframe_/23290324739/THRI-Desktop-RHS-300_1__container__"
-                    style={{ border: "0pt none", width: 300, height: 0 }}
-                  />
-                </div>
+                ></div>
               </div>
             </div>
           </div>
@@ -941,24 +1488,19 @@ const Article = () => {
       </section>
       <div className="ad-flex-all">
         <div
-          id="div-gpt-ad-stories-bottom-68c7ec4d0215019d6ccfd0e0"
+          id="div-gpt-ad-stories-bottom-689c4e323bc3b8556fba1014"
           data-cy="Ad"
           className="ad-text"
-          data-google-query-id="CProo7-G3Y8DFYSpZgIdOB4Tfg"
-        >
-          <div
-            id="google_ads_iframe_/23290324739/THRI-Desktop-Bottom-300_0__container__"
-            style={{ border: "0pt none", width: 300, height: 0 }}
-          />
-        </div>
+          data-google-query-id="CPqZ_4qdzJADFVmgrAId19sIPw"
+        ></div>
       </div>
       <div className="Stories_nextStoryContainer__Dr6xj container">
         <h2 className="Stories_nextStoryTitle__G3Ma4">Next Story</h2>
         <div className="Stories_nextStoryLine__l7CRg" />
       </div>
       <div
-        data-id="68c7ec4d0215019d6ccfd0e0"
-        data-slug="/features/insight/dulquer-salmaan-on-the-unexpected-success-of-lokah-we-thought-we-might-lose-money-on-this-film"
+        data-id="689c4e323bc3b8556fba1014"
+        data-slug="/lifestyle/travel/celebrity-cars-what-do-prabhas-hrithik-allu-arjun-hrithik-roshan-and-shraddha-kapoor-drive"
         data-position="top"
         data-marker="true"
         islast="false"
@@ -969,12 +1511,12 @@ const Article = () => {
           height: 10,
           top: "10%",
           pointerEvents: "none",
-          zIndex: -1,
+          zIndex: -9,
         }}
       />
       <div
-        data-id="68c7ec4d0215019d6ccfd0e0"
-        data-slug="/features/insight/dulquer-salmaan-on-the-unexpected-success-of-lokah-we-thought-we-might-lose-money-on-this-film"
+        data-id="689c4e323bc3b8556fba1014"
+        data-slug="/lifestyle/travel/celebrity-cars-what-do-prabhas-hrithik-allu-arjun-hrithik-roshan-and-shraddha-kapoor-drive"
         data-position="upperMiddle"
         data-marker="true"
         islast="false"
@@ -985,12 +1527,12 @@ const Article = () => {
           height: 10,
           top: "30%",
           pointerEvents: "none",
-          zIndex: -1,
+          zIndex: -9,
         }}
       />
       <div
-        data-id="68c7ec4d0215019d6ccfd0e0"
-        data-slug="/features/insight/dulquer-salmaan-on-the-unexpected-success-of-lokah-we-thought-we-might-lose-money-on-this-film"
+        data-id="689c4e323bc3b8556fba1014"
+        data-slug="/lifestyle/travel/celebrity-cars-what-do-prabhas-hrithik-allu-arjun-hrithik-roshan-and-shraddha-kapoor-drive"
         data-position="middle"
         data-marker="true"
         islast="false"
@@ -1001,12 +1543,12 @@ const Article = () => {
           height: 10,
           top: "50%",
           pointerEvents: "none",
-          zIndex: -1,
+          zIndex: -9,
         }}
       />
       <div
-        data-id="68c7ec4d0215019d6ccfd0e0"
-        data-slug="/features/insight/dulquer-salmaan-on-the-unexpected-success-of-lokah-we-thought-we-might-lose-money-on-this-film"
+        data-id="689c4e323bc3b8556fba1014"
+        data-slug="/lifestyle/travel/celebrity-cars-what-do-prabhas-hrithik-allu-arjun-hrithik-roshan-and-shraddha-kapoor-drive"
         data-position="lowerMiddle"
         data-marker="true"
         islast="false"
@@ -1017,12 +1559,12 @@ const Article = () => {
           height: 10,
           top: "70%",
           pointerEvents: "none",
-          zIndex: -1,
+          zIndex: -9,
         }}
       />
       <div
-        data-id="68c7ec4d0215019d6ccfd0e0"
-        data-slug="/features/insight/dulquer-salmaan-on-the-unexpected-success-of-lokah-we-thought-we-might-lose-money-on-this-film"
+        data-id="689c4e323bc3b8556fba1014"
+        data-slug="/lifestyle/travel/celebrity-cars-what-do-prabhas-hrithik-allu-arjun-hrithik-roshan-and-shraddha-kapoor-drive"
         data-position="bottom"
         data-marker="true"
         islast="false"
@@ -1033,7 +1575,7 @@ const Article = () => {
           height: 10,
           top: "90%",
           pointerEvents: "none",
-          zIndex: -1,
+          zIndex: -9,
         }}
       />
     </div>
